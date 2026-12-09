@@ -1,0 +1,207 @@
+{
+  "train": 1025602,
+  "diseases": 49,
+  "features": 208,
+  "metrics": {
+    "count": 134529,
+    "top1": 133561,
+    "top3": 134516
+  },
+  "case": {
+    "line": 2,
+    "truth": "GERD",
+    "steps": [
+      "E_201",
+      "E_53",
+      "E_70",
+      "E_78",
+      "E_98",
+      "E_140",
+      "E_167",
+      "E_173",
+      "E_217"
+    ]
+  },
+  "stages": [
+    {
+      "evidence": null,
+      "truthProbability": 0.025330253663283123,
+      "top3": [
+        [
+          "URTI",
+          0.06275916466712361
+        ],
+        [
+          "Viral pharyngitis",
+          0.0601013405144635
+        ],
+        [
+          "Anemia",
+          0.04939886959599317
+        ]
+      ]
+    },
+    {
+      "evidence": "E_201",
+      "truthProbability": 0.056247141740823646,
+      "top3": [
+        [
+          "URTI",
+          0.13751738585112339
+        ],
+        [
+          "Viral pharyngitis",
+          0.11592446908880187
+        ],
+        [
+          "Bronchitis",
+          0.07204859792202489
+        ]
+      ]
+    },
+    {
+      "evidence": "E_53",
+      "truthProbability": 0.07411633530305882,
+      "top3": [
+        [
+          "URTI",
+          0.18147114238122333
+        ],
+        [
+          "Viral pharyngitis",
+          0.1535657923291539
+        ],
+        [
+          "Bronchitis",
+          0.09490970040668187
+        ]
+      ]
+    },
+    {
+      "evidence": "E_70",
+      "truthProbability": 0.6378556424252649,
+      "top3": [
+        [
+          "GERD",
+          0.6378556424252649
+        ],
+        [
+          "Pancreatic neoplasm",
+          0.36149716350803457
+        ],
+        [
+          "Bronchitis",
+          5.139597666411389e-05
+        ]
+      ]
+    },
+    {
+      "evidence": "E_78",
+      "truthProbability": 0.9996673976245858,
+      "top3": [
+        [
+          "GERD",
+          0.9996673976245858
+        ],
+        [
+          "Pneumonia",
+          7.74401836436643e-05
+        ],
+        [
+          "Stable angina",
+          7.018073364691237e-05
+        ]
+      ]
+    },
+    {
+      "evidence": "E_98",
+      "truthProbability": 0.9999999641897022,
+      "top3": [
+        [
+          "GERD",
+          0.9999999641897022
+        ],
+        [
+          "Spontaneous rib fracture",
+          1.666930553075699e-08
+        ],
+        [
+          "Stable angina",
+          6.0419695742734544e-09
+        ]
+      ]
+    },
+    {
+      "evidence": "E_140",
+      "truthProbability": 0.9999999999873037,
+      "top3": [
+        [
+          "GERD",
+          0.9999999999873037
+        ],
+        [
+          "Spontaneous rib fracture",
+          9.490822329389914e-12
+        ],
+        [
+          "Stable angina",
+          1.1564659016414711e-12
+        ]
+      ]
+    },
+    {
+      "evidence": "E_167",
+      "truthProbability": 0.9999999999999938,
+      "top3": [
+        [
+          "GERD",
+          0.9999999999999938
+        ],
+        [
+          "Spontaneous rib fracture",
+          4.78000025555402e-15
+        ],
+        [
+          "Bronchiolitis",
+          9.312669140639197e-16
+        ]
+      ]
+    },
+    {
+      "evidence": "E_173",
+      "truthProbability": 1.0,
+      "top3": [
+        [
+          "GERD",
+          1.0
+        ],
+        [
+          "Bronchiolitis",
+          4.730416079672513e-18
+        ],
+        [
+          "Spontaneous rib fracture",
+          1.1175542149136027e-18
+        ]
+      ]
+    },
+    {
+      "evidence": "E_217",
+      "truthProbability": 1.0,
+      "top3": [
+        [
+          "GERD",
+          1.0
+        ],
+        [
+          "Bronchiolitis",
+          2.789208278642088e-20
+        ],
+        [
+          "Spontaneous rib fracture",
+          3.032953253304483e-22
+        ]
+      ]
+    }
+  ]
+}

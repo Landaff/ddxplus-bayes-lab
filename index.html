@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DDXPlus 疾病推理实验</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model-data.js"></script>
+  <script defer src="bayes.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>DDXPlus 疾病推理实验</h1>
+      <p>用贝叶斯网络观察证据如何改变疾病排序。仅用于合成病例教学。</p>
+      <dl id="metrics"></dl>
+    </header>
+    <div class="layout">
+      <section aria-labelledby="case-title">
+        <h2 id="case-title">留出病例推导</h2>
+        <p id="case"></p>
+        <div class="actions">
+          <button id="back">上一步</button>
+          <button id="next" class="primary">加入下一项证据</button>
+          <button id="reset">清空</button>
+        </div>
+        <p id="stage" role="status"></p>
+        <label for="feature">证据字段</label>
+        <select id="feature"></select>
+        <label for="value">观测值</label>
+        <select id="value">
+          <option value="">未知</option><option value="1">是</option><option value="0">否</option>
+        </select>
+        <ul id="observations"></ul>
+      </section>
+      <section aria-labelledby="result-title">
+        <h2 id="result-title">疾病后验排序</h2>
+        <p id="count"></p>
+        <ol id="ranking" aria-live="polite"></ol>
+        <p id="truth" class="truth"></p>
+        <details>
+          <summary>查看病例标签的条件概率表与因子</summary>
+          <p id="explanation"></p>
+          <table>
+            <thead><tr><th scope="col">证据</th><th scope="col">状态</th><th scope="col">似然</th></tr></thead>
+            <tbody id="factors"></tbody>
+          </table>
+        </details>
+      </section>
+    </div>
+    <p class="source">数据来源 <a href="https://mila-iqia.github.io/ddxplus/">DDXPlus</a>（CC BY 4.0）</p>
+  </main>
+</body>
+</html>
